@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|c:\\users\\ii novbe\\source\\repos\\task_5\\task_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|solutionrelative:task_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|c:\\users\\ii novbe\\source\\repos\\task_5\\task_5\\intern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|solutionrelative:task_5\\intern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|c:\\users\\ii novbe\\source\\repos\\task_5\\task_5\\ireportable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|solutionrelative:task_5\\ireportable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|c:\\users\\ii novbe\\source\\repos\\task_5\\task_5\\devoloper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|solutionrelative:task_5\\devoloper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|c:\\users\\ii novbe\\source\\repos\\task_5\\task_5\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|solutionrelative:task_5\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|c:\\users\\ii novbe\\source\\repos\\task_5\\task_5\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA221D1E-73FC-4D7D-B663-751791CD5D43}|Task_5\\Task_5.csproj|solutionrelative:task_5\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Manager.cs",
+              "RelativeDocumentMoniker": "Task_5\\Manager.cs",
+              "ToolTip": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Manager.cs",
+              "RelativeToolTip": "Task_5\\Manager.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T13:23:56.285Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Intern.cs",
+              "DocumentMoniker": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Intern.cs",
+              "RelativeDocumentMoniker": "Task_5\\Intern.cs",
+              "ToolTip": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Intern.cs",
+              "RelativeToolTip": "Task_5\\Intern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T13:23:27.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Devoloper.cs",
+              "DocumentMoniker": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Devoloper.cs",
+              "RelativeDocumentMoniker": "Task_5\\Devoloper.cs",
+              "ToolTip": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Devoloper.cs",
+              "RelativeToolTip": "Task_5\\Devoloper.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA0wBgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T13:21:43.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Employee.cs",
+              "RelativeDocumentMoniker": "Task_5\\Employee.cs",
+              "ToolTip": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Employee.cs",
+              "RelativeToolTip": "Task_5\\Employee.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA0wCMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:49:50.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IReportable.cs",
+              "DocumentMoniker": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\IReportable.cs",
+              "RelativeDocumentMoniker": "Task_5\\IReportable.cs",
+              "ToolTip": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\IReportable.cs",
+              "RelativeToolTip": "Task_5\\IReportable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:45:54.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Program.cs",
+              "RelativeDocumentMoniker": "Task_5\\Program.cs",
+              "ToolTip": "C:\\Users\\II Novbe\\source\\repos\\Task_5\\Task_5\\Program.cs*",
+              "RelativeToolTip": "Task_5\\Program.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwCQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:09:08.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
